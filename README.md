@@ -78,5 +78,8 @@
 
 - [**秘塔AI搜索**](https://metaso.cn/)
 
+- [**LobbyClip - 双照片酒店大厅短视频**](https://www.lobbyclip.com/)
+  * 将两张朋友、情侣或宠物照片合成酒店大厅双人短视频；照片布局预览和静态下载免费，AI MP4 生成付费。
+
 - [**Vidu AI**](https://www.vidu.com/zh)
   * Vidu AI - 极速生成高质量创意视频，用AI轻松表达想法。
